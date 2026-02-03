@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seenivasan | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-code"></i> Seenivasan
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#workshops">Workshops</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn-nav">Hire Me</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Seenivasan</span></h1>
+      <h2>B.E CSE Student | Java Developer | AI & Cybersecurity Enthusiast</h2>
+
+      <p>
+        2nd Year Computer Science Engineering student at PSNACET, Dindigul.
+        Passionate about building real-world projects, solving coding problems,
+        and exploring AI, Robotics, and Cybersecurity.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-main">View Projects</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="title">About Me</h2>
+    <p class="text">
+      I am Seenivasan, a dedicated Computer Science Engineering student with strong
+      knowledge in Java, Python, AI fundamentals, and cybersecurity.
+      I have completed multiple certifications from Oracle, Microsoft, Cisco, and Cognitive Class.
+    </p>
+
+    <div class="achievement-box">
+      <h3>🏆 Achievement</h3>
+      <p>Solved <b>250+</b> problems on CodeChef</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section dark">
+    <h2 class="title">Technical Skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fa-brands fa-java"></i> Java</div>
+      <div class="skill-card"><i class="fa-brands fa-python"></i> Python</div>
+      <div class="skill-card"><i class="fa-solid fa-c"></i> C</div>
+      <div class="skill-card"><i class="fa-solid fa-code"></i> C++</div>
+      <div class="skill-card"><i class="fa-brands fa-html5"></i> HTML</div>
+      <div class="skill-card"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section">
+    <h2 class="title">Certifications</h2>
+
+    <ul class="list">
+      <li>Oracle - Java Programming</li>
+      <li>Cognitive Class.ai - Python for Data Science</li>
+      <li>Cognitive Class.ai - SQL & Relational Database</li>
+      <li>Microsoft - Introduction to AI & ML Concepts</li>
+      <li>Cisco - IoT & Digital Transformation</li>
+      <li>Cisco - Python Essentials</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section dark">
+    <h2 class="title">Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+        <h3>Enhanced Restaurant Billing System (ERB)</h3>
+        <p>
+          A Java Swing based billing application demonstrating event-driven programming,
+          OOP principles, and user-friendly billing automation.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Student Grade Tracker</h3>
+        <p>
+          Java-based system to manage student records, calculate grades, and display results.
+          Strengthened core Java and data handling skills.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WORKSHOPS -->
+  <section id="workshops" class="section">
+    <h2 class="title">Workshops & Training</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h3>Mobile Robot & Line Follower Competition</h3>
+        <p>Thiagarajar College of Engineering, Madurai</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>AI Workshop - Vortex'25</h3>
+        <p>NIT Tiruchirappalli (National Symposium)</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Zero2Flag Cyber Newbie CTF Bootcamp</h3>
+        <p>KRIYAVAN Cyber Forensic Service Pvt Ltd + WiCyS PSNACET</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section dark">
+    <h2 class="title">Contact Me</h2>
+
+    <p class="text">Languages Known: Tamil | English</p>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Seenivasan </p>
+  </footer>
+
+</body>
+</html>
